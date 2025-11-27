@@ -1,0 +1,137 @@
+
+:root{
+    --bcolor: rgb(12, 12, 31);
+    --display: flex;
+    --color: white;
+
+}
+
+body{
+  background-color: var(--bcolor);
+  border: 3px  solid var(--color);
+  padding: 20px; 
+  margin: 40px;  
+}
+.bac{
+
+    height: 250px;
+    width: 1365px;
+}
+
+.box {
+    display: var(--display);
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bcolor) ;
+    color: var(--color);
+    padding: 10px 20px;
+    border: 2px  solid var(--color); 
+ 
+}
+
+
+.cat {
+    display: var(--display);
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color);
+    margin-left: 10px;
+}
+   .logo{
+     width: 100px;
+     height: 100px;
+     border-radius: 50%;
+     line-height: 100px;
+     font-size: 200px;
+     
+    }
+
+
+.dog{
+
+    color: var(--color);
+    font-size: 30px;
+    margin: 10px; 
+    padding: 0;
+    list-style: none;
+    display: var(--display);
+}
+
+
+
+.dog li{
+
+  margin-left : 50px; 
+ 
+
+
+}
+
+.dog a {
+    text-decoration: none;
+    color: var(--color);
+    font-size: 18px;
+  
+}
+
+ a:hover{
+
+ background: rgb(102, 98, 89);
+ border-radius: 15px;
+ 
+}
+
+
+.cat2{
+    
+  color: var(--color);
+    
+}
+
+.container{
+   display: var(--display);
+    gap: 20px;
+}
+
+.item{
+    background: transparent;
+    border-radius: 40px;
+    overflow: hidden;
+    text-align: center;
+    margin: 8px;
+    width: 300px;
+
+}
+
+
+.item a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+   
+     
+}
+.item p {
+    
+    font-size: 20px;
+    line-height: 1;
+    color: var(--color);
+    
+}
+.item img{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;    
+}
+
+footer {
+ 
+  color: var(--color);
+  text-align: center;
+  padding: 10px;
+  margin-top: 5px;
+  
+}
+
